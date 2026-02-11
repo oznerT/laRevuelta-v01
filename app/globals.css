@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 229, 229, 229;
+  --background-rgb: 5, 5, 5;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+  overscroll-behavior: none;
+  overflow-y: auto;
+  /* Force scroll */
+}
+
+html,
+body {
+  height: auto;
+  min-height: 100%;
+}
+
+/* Custom scrollbar hide if needed */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+/* Force canvas full height */
+canvas {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
